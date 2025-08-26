@@ -1,0 +1,114 @@
+Beginner Level (1–30) – Understanding basics
+
+1. Print numbers from 1 to 10 using a loop. **
+2. Print even numbers from 1 to 50.**
+3. Print odd numbers from 1 to 50.**
+4. Find the sum of numbers from 1 to n. **
+5. Find the factorial of a number. ** 
+6. Print the multiplication table of a number. **
+7. Print Fibonacci series up to n terms. **
+8. Count the number of digits in a number. --------------------
+9. Reverse a number using loop. **
+10. Check if a number is a palindrome.----------
+11. Check if a number is prime. **
+12. Find GCD (HCF) of two numbers.
+13. Find LCM of two numbers.
+14. Print all prime numbers between 1 to 100.
+15. Calculate the power of a number (without using pow function).
+16. Calculate sum of digits of a number.
+17. Find whether a number is Armstrong or not.
+18. Find whether a number is Strong or not.
+20. Print all Armstrong numbers between 1 to 1000.
+21. Print pattern:
+*
+* *
+* * *
+22. Print reverse triangle pattern:
+* * *
+* *
+*
+23. Print pyramid of stars.
+24. Take user input and use if-else to print "Even" or "Odd".
+25. Take input and check if number is positive, negative or zero.
+26. Write a function to find maximum of three numbers.
+27. Write a function to find minimum of three numbers.
+28. Check whether a character is vowel or consonant.
+29. Check leap year using if-else.
+30. Swap two numbers using a function.
+🟡 Intermediate Level (31–70) – Logic + Loop + Function
+
+31. Write a function to reverse a number.
+32. Find sum of squares of first n natural numbers.
+33. Write a function to convert decimal to binary.
+34. Write a function to convert binary to decimal.
+35. Count number of vowels and consonants in a string.
+36. Check if a string is palindrome using function.
+37. Write a function to calculate compound interest.
+38. Find all factors of a number
+39. Find next prime number after n.
+40. Print a hollow square pattern.
+41. Print diamond star pattern.
+42. Create a calculator using switch case.
+43. Find the largest element in an array.
+44. Find the smallest element in anarray.
+45. Sort an array using bubble sort.
+46. Count how many times a digit occurs in a number.
+47. Calculate average marks of n students.
+48. Find frequency of elements in an array.
+49. Reverse an array.
+50. Merge two arrays.
+51. Write a recursive function to find factorial.
+52. Write a recursive function for Fibonacci.
+53. Check if a number is palindrome using function.
+54. Count total number of words in a sentence.
+55. Count total number of characters in a string.
+56. Convert all characters in string to uppercase.
+57. Convert lowercase to uppercase (without using built-in function).
+58. Find second largest element in array.
+59. Find the first repeating element in an array.
+60. Remove duplicates from an array.
+61. Find the sum of digits of a number using recursion.
+62. Write a function to return sum of all even numbers in array.
+63. Find smallest and largest digit in a number.
+64. Count number of prime digits in a number.
+65. Write a function to find power of a number using loop.
+66. Find all palindromic numbers from 1 to 500.
+67. Write a program to simulate ATM withdrawal.
+68. Create a simple login system using if-else.
+69. Print pattern of numbers:
+1
+1 2
+1 2 3
+70. Print Pascal's Triangle.
+🔴 Advanced Level (71–100) – Multiple concepts
+
+71. Write a function to convert Roman numeral to Integer.
+72. Convert integer to Roman numeral
+73. Implement Linear Search using B.
+74 mplement Binary Search using function.
+75. Find missing number in an array from 1 to n.
+76. Find the duplicate element in an array.
+77. Find maximum subarray sum (Kadane’s algorithm).
+78. Find length of longest palindrome substring.
+79. Check if two strings are anagrams.
+80. Find number of vowels in each word of a sentence.
+81. Find all prime numbers in an array using function.
+82. Rotate an array to the right by k steps.
+83. Count the number of unique elements in an array.
+84. Implement a function to check perfect number.
+85. Generate random OTP using loop.
+86. Implement menu-driven program using switch-case.
+87. Check whether two numbers are co-prime.
+88. Write a program to solve quadratic equation.
+89. Count number of uppercase, lowercase, digit in a string.
+90. Check if a number can be expressed as sum of two primes.
+91. Write a function to calculate square root of a number.
+92. Implement selection sort algorithm.
+93. Implement insertion sort algorithm.
+94. Implement a function to print all substrings of a string.
+95. Write function to count digit frequency in a number.
+96. Implement Tower of Hanoi using recursion.
+97. Print spiral matrix pattern.
+98. Check magic number (sum of digits until single digit = 1).
+99. Implement simple password checker using if-else.
+100. Create a grading system using function and if-else.
